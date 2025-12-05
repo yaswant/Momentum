@@ -35,7 +35,7 @@ transferred to another system. This may therefore result in the data leaving the
 UK / European Economic Area. For further information, please see
 [GitHub Privacy Policy](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
-To end this Agreement please contact <Momentum_Partnership@metoffice.gov.uk>.
+To end this Agreement please contact <Scientific_Partnerships@metoffice.gov.uk>.
 This will result in your GitHub username being removed from the public list of
 CA signees and will prevent further Contributions from You being accepted into
 Momentum Open Source Software Components. Please be aware that for the purpose
