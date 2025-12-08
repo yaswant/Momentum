@@ -19,10 +19,4 @@ resources:
 
 ## Contact
 
-For additional support, contact us at
-[support@example.com](mailto:support@example.com).
-
----
-
-_If you are experiencing a critical issue, please include detailed steps to
-reproduce, logs, and your environment information when reaching out._
+For additional support, contact us at <Scientific_Partnerships@metoffice.gov.uk>.
