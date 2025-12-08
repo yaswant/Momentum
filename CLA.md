@@ -1,20 +1,20 @@
-# Momentum Open Source Software Contributor Agreement v1.0
+# Momentum Open Source Software Contributor Agreement
 
 Thank you for your interest in contributing to the Momentum Open Source Software
 Components, which are managed by the Met Office.
 
 In order to clarify the intellectual property rights granted with Contributions
 from any person or entity, the Met Office must have a Contributor Agreement
-(\"**CA**\" or "**Agreement**") that has been accepted by each Contributor,
+("**CA**" or "**Agreement**") that has been accepted by each contributor,
 indicating agreement to the terms below. Each contributing individual within a
 contributing organisation must personally sign the CA form.
 
-This CA is for your protection as a Contributor as well as the protection of the
+This CA is for your protection as a contributor as well as the protection of the
 Momentum Open Source Software Components and its users.
 
-To sign the CA please click the "Sign in with GitHub to agree" button below.
-Once agreed, this constitutes a legally binding agreement between You and the
-Met Office.
+> To sign the CA, please enter your details in the CONTRIBUTORS file located in
+> the software repository. By adding your details, you confirm your agreement to
+> the terms of this CA.
 
 The Met Office will collect, use, and process your Personal Data to support the
 development of the Momentum Open Source Software Components, maintain records of
@@ -45,40 +45,40 @@ does not affect your rights as a data subject, as set out in the
 [Privacy Policy](https://www.metoffice.gov.uk/about-us/legal/privacy).
 
 You accept and agree to the following terms and conditions for Your past,
-present and future Contributions submitted to Momentum. In return, the Met
-Office shall not use Your Contributions in a way that is contrary to the
+present and future Contributions submitted to the Momentum Framework. In return,
+the Met Office shall not use Your Contributions in a way that is contrary to the
 interests of users of the Momentum Open Source Software Components.
 
 **1. Definitions and interpretation**
 
 1.1 Save where the context requires otherwise, the definitions and rules of
-interpretation in this **Clause** **1** apply to this Agreement.
+interpretation in this **Clause 1** apply to this Agreement.
 
-\"**You**\" (or \"**Your**\") shall mean the copyright owner or legal entity
+"**You**" (or "**Your**") shall mean the copyright owner or legal entity
 authorised by the copyright owner that is making this Agreement with the Met
 Office. For legal entities, the entity making a Contribution and all other
 entities that control, are controlled by, or are under common control with that
-entity are considered to be a single Contributor.
+entity are considered to be a single contributor.
 
-For the purposes of this definition, \"**control**\" means (i) the power, direct
+For the purposes of this definition, "**control**" means (i) the power, direct
 or indirect, to cause the direction or management of such entity, whether by
 contract or otherwise, or (ii) ownership of fifty percent (50%) or more of the
 outstanding shares, or (iii) beneficial ownership of such entity.
 
-\"**Contribution**\" shall mean any original work of authorship, including any
+"**Contribution**" shall mean any original work of authorship, including any
 modifications or additions to an existing work, that is intentionally submitted
 by You to the Momentum Open Source Software Components. For the purposes of this
-definition, \"**submitted**\" means any form of electronic, verbal, or written
+definition, "**submitted**" means any form of electronic, verbal, or written
 communication sent to Momentum Consortium and/or the Met Office or their
 representatives or members, including (but not limited to) communication on
 electronic mailing lists, source code control systems, and issue tracking
 systems that are managed by, or on behalf of, the Momentum Consortium for the
 purpose of discussing and improving the Momentum Framework, but excluding
 communication that is conspicuously marked or otherwise designated in writing by
-You as \"**Not a Contribution**\".
+You as "**Not a Contribution**".
 
 "**Met Office**" shall mean the Met Office, an Executive Agency of the
-Department for Science, Innovation & Technology of the United Kingdom of Great
+Department for Science, Innovation and Technology of the United Kingdom of Great
 Britain and Northern Ireland ("**DSIT**"), whose principal place of business is
 situated at FitzRoy Road, Exeter, Devon EX1 3PB, United Kingdom, for and on
 behalf of DSIT.
@@ -140,11 +140,12 @@ by law, You waive, and if waiver is not possible, agree not to assert, such
 moral rights against the Met Office or any of the Met Office's licensees, either
 directly or indirectly.
 
-2.3 To ensure the integrity, quality, applicability and usefulness of Momentum,
-the Met Office has strict vetting procedures in relation to Contributions to
-Momentum, so not all Contributions will be included as part of Momentum Open
-Source Software Components. Accordingly, You acknowledge that the Met Office is
-not obliged to use Your Contribution or any part of it.
+2.3 To ensure the integrity, quality, applicability and usefulness of the
+Momentum Framework, the Met Office has strict vetting procedures in relation to
+Contributions to the Momentum Framework, so not all Contributions will be
+included as part of Momentum Open Source Software Components. Accordingly, You
+acknowledge that the Met Office is not obliged to use Your Contribution or any
+part of it.
 
 **3 Outbound Licence**
 
@@ -171,18 +172,18 @@ of Momentum.
 
 4.1 You warrant that:
 
-> 4.1.1 You own the copyright in the Contribution Submitted by You and that You
-> can legally grant the rights set out in this Agreement;
->
-> 4.1.2 the details recited above are correct and agree to execute, sign and do,
-> and procure on the part of the authors the execution, signing and doing of all
-> such further documents, acts, and things as the Met Office (on behalf of the
-> British Crown) may require to vest fully in it the full legal title to and
-> benefit of the copyright in the Contribution.
->
-> 4.1.3 to the best of your knowledge and belief, Contribution Submitted by You
-> does not and will not violate third party copyrights, trade marks, patents or
-> other intellectual property rights.
+4.1.1 You own the copyright in the Contribution Submitted by You and that You
+can legally grant the rights set out in this Agreement;
+
+4.1.2 the details recited above are correct and agree to execute, sign and do,
+and procure on the part of the authors the execution, signing and doing of all
+such further documents, acts, and things as the Met Office (on behalf of the
+British Crown) may require to vest fully in it the full legal title to and
+benefit of the copyright in the Contribution.
+
+4.1.3 to the best of your knowledge and belief, Contribution Submitted by You
+does not and will not violate third party copyrights, trade marks, patents or
+other intellectual property rights.
 
 4.2 You agree to notify the Met Office if You become aware of any circumstance
 which would make any of the warranties made in **Clause 4.1** inaccurate in any
@@ -191,12 +192,12 @@ respect.
 **5 Acknowledgement**
 
 5.1 The Met Office acknowledges that the Contribution Submitted by You is free
-of charge and is made for the benefit of the Momentum Consortium and Momentum as
-a whole. Accordingly, the Met Office acknowledges that, save for the warranties
-set out in **Clause 4** above (which are necessary to enable the provenance of
-Momentum to be properly established), it accepts that all Contributions
-Submitted by You are "as is", without any express or implied warranties of any
-kind.
+of charge and is made for the benefit of the Momentum Consortium and the
+Momentum Framework as a whole. Accordingly, the Met Office acknowledges that,
+save for the warranties set out in **Clause 4** above (which are necessary to
+enable the provenance of Momentum to be properly established), it accepts that
+all Contributions Submitted by You are "as is", without any express or implied
+warranties of any kind.
 
 5.2 For the avoidance of doubt, as stated in **Clause 2.3** above, the Met
 Office need not incorporate the whole or any part of Your Contribution in the
@@ -281,45 +282,39 @@ limited to, an injunction).
 copyright assignment and for a grant of licence, and not a contract of
 employment.
 
-12.2. No waiver by either party of any of its rights under this Agreement shall
+12.2 No waiver by either party of any of its rights under this Agreement shall
 release the other party from full performance of its other obligations stated
 herein.
 
-12.3. Nothing in this Agreement shall be deemed to constitute, evidence, or
+12.3 Nothing in this Agreement shall be deemed to constitute, evidence, or
 comprise a partnership between the Parties or to constitute either party the
 agent of the other.
 
-12.4. Neither party may assign its rights under this Agreement in whole or in
+12.4 Neither party may assign its rights under this Agreement in whole or in
 part to any person, firm or company without the prior written agreement of the
 other party.
 
-12.5. No amendment, waiver, or variation, of this Agreement, whether in whole or
+12.5 No amendment, waiver, or variation, of this Agreement, whether in whole or
 in part, shall be binding on the Parties unless set out in writing and signed by
 or on behalf of the Parties by their duly authorised representatives.
 
-12.6. If any provision of this Agreement is held by a competent authority to be
+12.6 If any provision of this Agreement is held by a competent authority to be
 illegal, invalid, or unenforceable, whether in whole or in part, the validity of
 the remainder of the relevant provision and the remaining provisions shall not
 be affected or prejudiced.
 
-12.7. Each party shall, at its own cost and expense, from time to time do or
+12.7 Each party shall, at its own cost and expense, from time to time do or
 procure the execution of all documents as may be reasonably necessary in order
 to give effect to the provisions of this Agreement.
 
-12.8. The Parties to this Agreement do not intend that any of its terms will be
+12.8 The Parties to this Agreement do not intend that any of its terms will be
 enforceable by any person not a party to it.
 
-12.9. This Agreement shall be governed by and construed in accordance with the
+12.9 This Agreement shall be governed by and construed in accordance with the
 laws of the England and Wales.
 
-12.10. The Parties irrevocably agree that the courts which are located in the
+12.10 The Parties irrevocably agree that the courts which are located in the
 United Kingdom shall, subject to **Clause 10** and **11**, have exclusive
 jurisdiction to settle any dispute or claim that arises out of, or in connection
 with, this Agreement or its subject matter or formation (including
 non-contractual disputes or claims).
-
----
-
-To sign the CA, please enter your details in the CONTRIBUTORS file located in
-the software repository. By adding your details, you confirm your agreement to
-the terms of this CA.
