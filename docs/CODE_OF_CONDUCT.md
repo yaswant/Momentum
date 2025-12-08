@@ -49,6 +49,6 @@ deemed appropriate by project maintainers.
 ## Contact
 
 If you experience or witness unacceptable behavior, please contact the
-maintainers at [contact email or method].
+maintainers at <Scientific_Partnerships@metoffice.gov.uk>.
 
 Thank you for helping us create a positive community!
