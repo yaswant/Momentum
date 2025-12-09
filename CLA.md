@@ -19,7 +19,8 @@ Momentum Open Source Software Components and its users.
 
 **To sign the CA, please enter your details in the `CONTRIBUTORS.md` file
 located in the software repository. By adding your details, you confirm your
-agreement to the terms of this CA.**
+agreement to the terms of this CA. Once agreed, this constitutes a legally
+binding agreement between You and the Met Office.**
 
 The Met Office will collect, use, and process your Personal Data to support the
 development of the Momentum Open Source Software Components, maintain records of
