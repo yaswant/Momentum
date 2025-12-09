@@ -12,9 +12,9 @@ contributing organisation must personally sign the CA form.
 This CA is for your protection as a contributor as well as the protection of the
 Momentum Open Source Software Components and its users.
 
-> To sign the CA, please enter your details in the CONTRIBUTORS file located in
-> the software repository. By adding your details, you confirm your agreement to
-> the terms of this CA.
+> To sign the CA, please enter your details in the `CONTRIBUTORS.md` file
+> located in the software repository. By adding your details, you confirm your
+> agreement to the terms of this CA.
 
 The Met Office will collect, use, and process your Personal Data to support the
 development of the Momentum Open Source Software Components, maintain records of
