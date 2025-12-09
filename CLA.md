@@ -1,5 +1,5 @@
 ---
-Title: Momentum Conrtibutor Agreement
+Title: Momentum Contributor Agreement
 Version: 1.0
 ---
 
