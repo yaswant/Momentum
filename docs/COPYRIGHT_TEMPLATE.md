@@ -15,7 +15,7 @@ necessary to reflect specific requirements.
 
 ## Fortran
 
-```fortran
+```f03
 ! -----------------------------------------------------------------------------
 ! (C) Crown copyright Met Office. All rights reserved.
 ! The file LICENCE, distributed with this code, contains details of the terms
