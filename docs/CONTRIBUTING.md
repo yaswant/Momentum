@@ -8,7 +8,7 @@ improve Momentum&reg; codebase. 🚀
 Please refer to
 [Simulation Systems Working Practices documentation](https://metoffice.github.io/simulation-systems/)
 
-1. **🍴 Fork the repository**
+1. **🍴 [Fork the repository](https://metoffice.github.io/simulation-systems/WorkingPractices/forking.html#creating-a-fork)**
 2. **💻 Clone your fork**  
    `git clone https://github.com/<your-username>/<repo-name>.git`
 3. **🌿 Create a branch**  
@@ -55,40 +55,49 @@ modified files, your role is primarily that of an observer.
   general comment to bring it to their attention. 🚨
 - **Curiosity over Criticism:** If you are asking for your own learning, phrase
   it as a question (e.g., _"Help me understand why X was chosen here?"_) rather
-  than a directive.
+  than a directive. To keep the PR clean, carry out extended learning
+  conversations in the linked issue or via offline discussion with the
+  Reviewer/Developer. If an offline discussion results in a decision or
+  technical change, only the Reviewer or Developer should provide a brief
+  summary in the PR comments to ensure the rationale is documented.
+- **Hands Off:** **Never** push commits to or edit someone else's PR without
+  their explicit prior permission. 🚫
 - **Supportive Feedback:** Positive "moral support" comments (e.g., _"Great
   refactor!"_) are always welcome as long as they do not disrupt active
   technical discussions. 🙌
 
-### 2. ⚖️ Conflict Resolution & Branch Management
+### 2. ⚖️ Updating Branches and Resolving Conflicts
 
-Handling code conflicts and branch synchronisation is the **sole responsibility
-of the PR Author.** See [Emergency Overrides](#4-emergency-overrides).
-
-- **Do Not "Merge Main" for Others:** Never click the "Update branch" or "Merge
-  main" button on a PR that is not your own. This can disrupt the Author's local
-  history or force an unwanted rebase/merge strategy on them.
-- **Hands Off Conflicts:** Resolving conflicts requires an intimate
-  understanding of the new logic. Intervening without being the Author risks
-  introducing bugs or accidentally reverting intended changes.
-- **Exceptions:** Only assist with conflicts if the Author explicitly requests
-  help in the PR comments.
+- **Version Branching:** For Momentum&reg; repositories requiring version branches,
+  _do not_ merge `main` into your branch until the PR is approved. You may
+  bypass this only if you specifically need recent changes to continue
+  development.
+- **Reviewer Updates:** The Code Reviewer will only update a branch or resolve
+  conflicts once **the PR is approved and the reviewer has priority to merge
+  into `main`**.
+- **Merge Restrictions:** Never merge `main` into someone else's branch unless
+  the above conditions are met. (See
+  [Emergency Overrides](#4--emergency-overrides)).
+- **Conflict Resolution:** The Code Reviewers may resolve simple conflicts
+  (including KGOs or macros) at their discretion. Complex conflicts remain the
+  Developer's responsibility; the Code Reviewer should coordinate with the
+  Developer to address these.
 
 ### 3. ✅ Approval & Merging
 
 - **The Final Word:** Only assigned Reviewers or Codeowners provide the official
   "Approve" status required for merging.
-- **Admin-Led Merging:** To ensure a final layer of quality control and
+- **Maintainer-Led Merging:** To ensure a final layer of quality control and
   security, the **Author is prohibited from merging their own PR.** 🔒
 - **Reviewer Responsibility:** Once all CI checks pass and approvals are met, an
-  **assigned Reviewer with Admin privileges** must perform the final merge into
-  the `main` branch.
+  **assigned Reviewer with Maintainer privileges** must perform the final merge
+  into the `main` branch.
 
 ### 4. 🚑 Emergency Overrides
 
-In rare cases where an Author is unavailable (Out of Office, sudden illness, or
-PTO) and their PR is blocking a release or fixing a critical production bug, an
-**Emergency Override** may be performed by a **Codeowner** or **Lead
+In exceptional cases where an Author is unavailable (Out of Office or sudden
+illness) and their PR is blocking a release or fixing a critical production bug,
+an **Emergency Override** may be performed by a **Codeowner** or **Lead
 Developer**.
 
 - **The "Blocker" Criteria:** Overrides should only happen if the PR is critical
@@ -103,7 +112,7 @@ Developer**.
   the changes made in their absence when they return.
 
 > [!WARNING]
-> Failure to follow these guidelines may lead to comments being hidden or PR
-> interactions being restricted to ensure project velocity.
+> Failure to follow these guidelines may lead to comments being
+> hidden or PR interactions being restricted to ensure project velocity.
 
 Thank you for helping make Momentum&reg; better! 🌟
