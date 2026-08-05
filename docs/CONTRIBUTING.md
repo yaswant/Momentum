@@ -1,7 +1,7 @@
 # 🤝 Contributing to Momentum&reg; codebase
 
 Thank you for your interest in contributing! We welcome all contributions to
-improve Momentum&reg; codebase. 🚀
+improve Momentum codebase. 🚀
 
 ## 🛠️ How to Contribute
 
@@ -68,7 +68,7 @@ modified files, your role is primarily that of an observer.
 
 ### 2. ⚖️ Updating Branches and Resolving Conflicts
 
-- **Version Branching:** For Momentum&reg; repositories requiring version branches,
+- **Version Branching:** For Momentum repositories requiring version branches,
   _do not_ merge `main` into your branch until the PR is approved. You may
   bypass this only if you specifically need recent changes to continue
   development.
@@ -115,4 +115,4 @@ Developer**.
 > Failure to follow these guidelines may lead to comments being
 > hidden or PR interactions being restricted to ensure project velocity.
 
-Thank you for helping make Momentum&reg; better! 🌟
+Thank you for helping make Momentum better! 🌟
