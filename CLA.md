@@ -1,6 +1,6 @@
 ---
 Title: Momentum Contributor Agreement
-Version: 1.0
+Version: 2.0
 ---
 
 # Momentum Open Source Software Contributor Agreement
@@ -72,8 +72,9 @@ contract or otherwise, or (ii) ownership of fifty percent (50%) or more of the
 outstanding shares, or (iii) beneficial ownership of such entity.
 
 "**Contribution**" shall mean any original work of authorship, including any
-modifications or additions to an existing work, that is intentionally submitted
-by You to the Momentum Open Source Software Components. For the purposes of this
+modifications or additions to an existing work or any work created with the
+assistance of any Generative AI Tool, that is intentionally submitted by You to
+the Momentum Open Source Software Components. For the purposes of this
 definition, "**submitted**" means any form of electronic, verbal, or written
 communication sent to Momentum Consortium and/or the Met Office or their
 representatives or members, including (but not limited to) communication on
@@ -82,6 +83,12 @@ systems that are managed by, or on behalf of, the Momentum Consortium for the
 purpose of discussing and improving the Momentum Framework, but excluding
 communication that is conspicuously marked or otherwise designated in writing by
 You as "**Not a Contribution**".
+
+"**Generative AI Tool**" means any software, service, model, system, coding
+assistant, or autonomous or semi-autonomous agent that uses generative
+artificial intelligence to generate, suggest, modify, translate, review, test,
+debug, or otherwise assist in producing source code, scripts, software
+configurations, software documentation or any other contribution.
 
 "**Met Office**" shall mean the Met Office, an Executive Agency of the
 Department for Science, Innovation and Technology of the United Kingdom of Great
@@ -190,6 +197,9 @@ benefit of the copyright in the Contribution.
 4.1.3 to the best of your knowledge and belief, Contribution Submitted by You
 does not and will not violate third party copyrights, trade marks, patents or
 other intellectual property rights.
+
+4.1.4 if You use any Generative AI Tool in preparing Your Contribution, Your use
+of that tool complies with the [Met Office Simulation Systems AI Policy](https://metoffice.github.io/simulation-systems/FurtherDetails/ai.html).
 
 4.2 You agree to notify the Met Office if You become aware of any circumstance
 which would make any of the warranties made in **Clause 4.1** inaccurate in any
